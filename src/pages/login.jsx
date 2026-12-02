@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { email } from 'zod';
 
 function Login() {
 
@@ -9,7 +10,7 @@ function Login() {
     const navigate = useNavigate()
 
     const[formdata,setFormdata] = useState({
-        username:"",
+        email:"",
         password:""
     })
 
@@ -35,7 +36,7 @@ function Login() {
             <h1>Login Page</h1><br></br>
 
             <form onSubmit={handleSubmit}>
-                <input type="text" placeholder="Enter username" name="username" onChange={handleChange}/>
+                <input type="email" placeholder="Enter Email" name="email" onChange={handleChange}/>
                 <br /><br />
                 <input type="password" placeholder="Enter password" name="password" onChange={handleChange} />
                 <br /><br />

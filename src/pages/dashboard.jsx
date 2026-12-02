@@ -1,30 +1,31 @@
 import {useEffect,useState} from  "react";
-import {useLocation} from  "react-router-dom"
+import { useLocation } from "react-router-dom"
+import API from "../components/api";
 function Dashboard() {
     const location = useLocation();
     const [userdata, setUserdata] = useState("");
     //function displaydata() {
-        //setUserdata(location,state);
-        //console.log(userdata)
+    //setUserdata(location,state);
+    //console.log(userdata)
     //}
-    const [Count, setCount] = usestate(0)
+    //const [Count, setCount] = usestate(0)
     useEffect(() => {
         setUserdata(location.state)
         console.log(userdata)
-    }, [Count])
+    },)
 
     const checkpoint = async () => {
-        const response = await APi.get("/api/get")
+        const response = await API.get("/api/get")
         console.log(response.data);
+    }
     return (
-        <div>
-            <h1>Dashboard</h1>
-            <button onClick={() => setCount(Count + 1)}>{
-                userdata.username}</button>
+            <div>
+                <h1>Dashboard</h1>
+                <button onClick={checkpoint}>Button</button>
+            </div>
+        );
+    }
+export default Dashboard;  
 
-            <button onClick={checkpoint}>Button</button>
-        </div>
-    );
-}
 
-export default Dashboard;
+
