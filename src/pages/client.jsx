@@ -1,7 +1,7 @@
 function Client() {
     return (
         <div>
-            <h1>Client</h1>
+            <h1>client</h1>
             
         </div>
     );

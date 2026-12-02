@@ -32,7 +32,7 @@ function Register() {
                 <p>{errors.password?.message}</p>
                 <input type="email" placeholder="Enter email" name="email" {...register("email")} />
                 <p>{errors.email?.message}</p>
-                <input type="number" placeholder="Enter age" name="numbercd"  {...register("age")} />
+                <input type="number" placeholder="Enter age" name="number"  {...register("age")} />
                 <p>{errors.age?.message}</p>
                 <button type="submit">Login</button>
             </form>
