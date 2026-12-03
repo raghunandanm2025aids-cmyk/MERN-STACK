@@ -1,7 +1,8 @@
 **/git_backup/
 **/node_modules/
-**/.env
 **/dist/
+**/.env
+.env
 Backend/package.json1
 Backend/package.jsongit
 Backend/git
