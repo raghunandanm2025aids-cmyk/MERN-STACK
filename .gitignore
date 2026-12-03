@@ -1,0 +1,13 @@
+**/git_backup/
+**/node_modules/
+**/.env
+**/dist/
+Backend/package.json1
+Backend/package.jsongit
+Backend/git
+frontend/git
+/Backend/index.html
+/Backend/.oxlintrc.json
+/Backend/public/
+/Backend/src/
+/Backend/vite.config.js
